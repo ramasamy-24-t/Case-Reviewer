@@ -1,0 +1,23 @@
+{
+  "n": 200,
+  "format_valid_rate": 1.0,
+  "accuracy": 0.88,
+  "precision": 0.8114754098360656,
+  "recall_tpr": 0.99,
+  "specificity_tnr": 0.77,
+  "f1": 0.8918918918918919,
+  "tp": 99,
+  "fp": 23,
+  "tn": 77,
+  "fn": 1,
+  "predicted_ood_rate": 0.0,
+  "confusion": {
+    "suspicious|suspicious": 99,
+    "benign|benign": 77,
+    "benign|suspicious": 23,
+    "suspicious|benign": 1
+  },
+  "phase": "grpo",
+  "split": "val",
+  "seconds": 58.9
+}

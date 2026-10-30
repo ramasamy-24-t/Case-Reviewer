@@ -1,0 +1,49 @@
+{
+  "config": {
+    "n_cases": 48,
+    "max_new_tokens": 64,
+    "gpu": "Tesla T4",
+    "usd_per_gpu_hour_assumed": 0.35
+  },
+  "nf4_lora": {
+    "tag": "nf4 + LoRA (unmerged)",
+    "weights_gb": 0.741279488,
+    "peak_extra_gb": 0.17617408,
+    "b1_p50_ms": 1868.5075829998823,
+    "b1_p95_ms": 2274.247354000181,
+    "b8_cases_per_s": 3.4117194499254837,
+    "b8_tokens_per_s": 67.45253662456841,
+    "usd_per_million_cases": 28.496546579861853,
+    "accuracy": 0.8333333333333334
+  },
+  "encode_only_p50_ms": 69.63513000027888,
+  "fp16_merged": {
+    "tag": "fp16 merged",
+    "weights_gb": 0.988065792,
+    "peak_extra_gb": 0.07571968,
+    "b1_p50_ms": 567.2503680007139,
+    "b1_p95_ms": 633.6286810001184,
+    "b8_cases_per_s": 9.406064656523153,
+    "b8_tokens_per_s": 185.9657366466765,
+    "usd_per_million_cases": 10.336120978585674,
+    "accuracy": 0.75
+  },
+  "label_agreement_nf4_vs_fp16": 0.9166666666666666,
+  "kv_cache_nf4": {
+    "tag": "nf4 + LoRA",
+    "cold_s_per_case": 5.200436314916639,
+    "warm_s_per_case": 5.286794500416666,
+    "speedup": 0.9836653031448034,
+    "identical_outputs": 1.0,
+    "passes_per_case": 3
+  },
+  "kv_cache_fp16": {
+    "tag": "fp16 merged",
+    "cold_s_per_case": 1.5952405375833223,
+    "warm_s_per_case": 1.7148357031666517,
+    "speedup": 0.9302585283461953,
+    "identical_outputs": 1.0,
+    "passes_per_case": 3
+  },
+  "merged_export": "/content/case-reviewer-slm/merged_fp16"
+}

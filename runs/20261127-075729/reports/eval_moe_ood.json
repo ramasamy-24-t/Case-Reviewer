@@ -1,0 +1,21 @@
+{
+  "n": 120,
+  "format_valid_rate": 1.0,
+  "accuracy": 1.0,
+  "precision": 0.0,
+  "recall_tpr": 0.0,
+  "specificity_tnr": 1.0,
+  "f1": 0.0,
+  "tp": 0,
+  "fp": 0,
+  "tn": 120,
+  "fn": 0,
+  "predicted_ood_rate": 1.0,
+  "confusion": {
+    "out_of_domain|out_of_domain": 120
+  },
+  "ood_detection_rate": 1.0,
+  "phase": "moe",
+  "split": "ood",
+  "temperature": 1.401950716972351
+}

@@ -1,0 +1,64 @@
+{
+  "examples": {
+    "tp": {
+      "total": 1.4,
+      "format_adherence": 1.0,
+      "label_accuracy": 1.0,
+      "false_positive_penalty": 0.0
+    },
+    "tn": {
+      "total": 1.4,
+      "format_adherence": 1.0,
+      "label_accuracy": 1.0,
+      "false_positive_penalty": 0.0
+    },
+    "fp": {
+      "total": -0.3,
+      "format_adherence": 1.0,
+      "label_accuracy": 0.0,
+      "false_positive_penalty": -1.0
+    },
+    "fn": {
+      "total": 0.4,
+      "format_adherence": 1.0,
+      "label_accuracy": 0.0,
+      "false_positive_penalty": 0.0
+    },
+    "ood_hit": {
+      "total": 1.4,
+      "format_adherence": 1.0,
+      "label_accuracy": 1.0,
+      "false_positive_penalty": 0.0
+    },
+    "ood_fp": {
+      "total": -0.3,
+      "format_adherence": 1.0,
+      "label_accuracy": 0.0,
+      "false_positive_penalty": -1.0
+    },
+    "prose": {
+      "total": 0.0,
+      "format_adherence": 0.0,
+      "label_accuracy": 0.0,
+      "false_positive_penalty": 0.0
+    },
+    "partial": {
+      "total": 0.0,
+      "format_adherence": 0.0,
+      "label_accuracy": 0.0,
+      "false_positive_penalty": 0.0
+    }
+  },
+  "mixed_advantages": [
+    0.9999999882352942,
+    -0.999999988235294,
+    0.9999999882352942,
+    -0.999999988235294
+  ],
+  "flat_advantages": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ]
+}

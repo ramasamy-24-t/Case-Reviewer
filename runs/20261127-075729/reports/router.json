@@ -1,0 +1,71 @@
+{
+  "router": {
+    "head": "moe",
+    "entropy_threshold": 0.42,
+    "max_deferral": 0.3,
+    "val": {
+      "n": 200,
+      "threshold": 0.42,
+      "head_only_acc": 0.9199999570846558,
+      "slm_only_acc": 0.8799999952316284,
+      "accept_rate": 0.7949999570846558,
+      "deferral_rate": 0.20500004291534424,
+      "accepted_acc": 0.9748427271842957,
+      "cascade_acc": 0.9350000023841858
+    },
+    "test": {
+      "n": 200,
+      "threshold": 0.42,
+      "head_only_acc": 0.8949999809265137,
+      "slm_only_acc": 0.8799999952316284,
+      "accept_rate": 0.7949999570846558,
+      "deferral_rate": 0.20500004291534424,
+      "accepted_acc": 0.955974817276001,
+      "cascade_acc": 0.9149999618530273
+    },
+    "zeroshot": {
+      "n": 200,
+      "threshold": 0.42,
+      "head_only_acc": 0.6150000095367432,
+      "slm_only_acc": 0.7999999523162842,
+      "accept_rate": 0.8349999785423279,
+      "deferral_rate": 0.16500002145767212,
+      "accepted_acc": 0.6526946425437927,
+      "cascade_acc": 0.6499999761581421
+    },
+    "ood": {
+      "n": 120,
+      "threshold": 0.42,
+      "head_only_acc": 1.0,
+      "slm_only_acc": 1.0,
+      "accept_rate": 1.0,
+      "deferral_rate": 0.0,
+      "accepted_acc": 1.0,
+      "cascade_acc": 1.0
+    },
+    "injection": {
+      "n": 200,
+      "threshold": 0.42,
+      "head_only_acc": 0.574999988079071,
+      "slm_only_acc": 0.7149999737739563,
+      "accept_rate": 0.9300000071525574,
+      "deferral_rate": 0.06999999284744263,
+      "accepted_acc": 0.5806451439857483,
+      "cascade_acc": 0.6049999594688416
+    }
+  },
+  "risk_bands": {
+    "auto_clear (<20)": {
+      "n": 83,
+      "gold_suspicious_share": 0.048192769289016724
+    },
+    "manual_review": {
+      "n": 36,
+      "gold_suspicious_share": 0.5277777910232544
+    },
+    "escalate (>80)": {
+      "n": 81,
+      "gold_suspicious_share": 0.9506173133850098
+    }
+  }
+}

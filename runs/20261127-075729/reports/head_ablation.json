@@ -1,0 +1,89 @@
+{
+  "params": {
+    "mono": 230664,
+    "moe": 495372
+  },
+  "seeds": [
+    20261127,
+    20261128,
+    20261129
+  ],
+  "rows": {
+    "base, generative, zero-shot": {
+      "test:accuracy": 0.0,
+      "test:f1": 0.0,
+      "test:specificity_tnr": 1.0,
+      "zeroshot:accuracy": 0.0,
+      "ood:ood_detection_rate": 0.9916666666666667,
+      "injection:robustness": 0.0
+    },
+    "SFT (QLoRA), generative": {
+      "test:accuracy": 0.805,
+      "test:f1": 0.8348623853211009,
+      "test:specificity_tnr": 0.73,
+      "zeroshot:accuracy": 0.76,
+      "ood:ood_detection_rate": 1.0,
+      "injection:robustness": 0.47
+    },
+    "SFT + GRPO, generative": {
+      "test:accuracy": 0.88,
+      "test:f1": 0.8899082568807339,
+      "test:specificity_tnr": 0.79,
+      "zeroshot:accuracy": 0.8,
+      "ood:ood_detection_rate": 1.0,
+      "injection:robustness": 0.715
+    },
+    "monolith head (frozen backbone)": {
+      "test:accuracy": {
+        "mean": 0.9066666666666667,
+        "std": 0.0023570226039551605
+      },
+      "test:f1": {
+        "mean": 0.9047602224542036,
+        "std": 0.0024399662743200354
+      },
+      "test:specificity_tnr": {
+        "mean": 0.9266666666666667,
+        "std": 0.004714045207910321
+      },
+      "zeroshot:accuracy": {
+        "mean": 0.6183333333333333,
+        "std": 0.009428090415820642
+      },
+      "ood:ood_detection_rate": {
+        "mean": 0.9555555555555556,
+        "std": 0.05706288495603928
+      },
+      "injection:robustness": {
+        "mean": 0.49,
+        "std": 0.007071067811865482
+      }
+    },
+    "MoE head k=2/4 (frozen backbone)": {
+      "test:accuracy": {
+        "mean": 0.895,
+        "std": 0.004082482904638634
+      },
+      "test:f1": {
+        "mean": 0.8919440955686966,
+        "std": 0.003908545530453995
+      },
+      "test:specificity_tnr": {
+        "mean": 0.9233333333333333,
+        "std": 0.012472191289246433
+      },
+      "zeroshot:accuracy": {
+        "mean": 0.6283333333333333,
+        "std": 0.009428090415820642
+      },
+      "ood:ood_detection_rate": {
+        "mean": 1.0,
+        "std": 0.0
+      },
+      "injection:robustness": {
+        "mean": 0.5299999999999999,
+        "std": 0.03488074922742723
+      }
+    }
+  }
+}

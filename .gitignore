@@ -1,0 +1,25 @@
+# Colab and Drive downloads. The extracted run is what the repo keeps.
+*.zip
+
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+.venv/
+venv/
+
+# Secrets and local experiment trackers
+.env
+.env.*
+wandb/
+
+# Resume state and intermediate checkpoints. Final adapters live in sft/final and grpo/final.
+runs/**/optimizer.pt
+runs/**/checkpoint-*/
+runs/**/rng_state.pth
+runs/**/scheduler.pt
+
+# Merged fp16 export. model.safetensors is about 988 MB, over GitHub's 100 MB file limit.
+merged_fp16/
+models/merged_fp16/

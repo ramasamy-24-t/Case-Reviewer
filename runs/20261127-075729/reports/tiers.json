@@ -1,0 +1,235 @@
+{
+  "confusion_test": {
+    "base": {
+      "benign|out_of_domain": 96,
+      "suspicious|out_of_domain": 99,
+      "benign|None": 4,
+      "suspicious|None": 1
+    },
+    "sft": {
+      "benign|benign": 70,
+      "suspicious|suspicious": 91,
+      "suspicious|out_of_domain": 5,
+      "suspicious|benign": 4,
+      "benign|suspicious": 27,
+      "benign|out_of_domain": 3
+    },
+    "grpo": {
+      "benign|benign": 79,
+      "suspicious|suspicious": 97,
+      "suspicious|benign": 3,
+      "benign|suspicious": 21
+    },
+    "mono": {
+      "benign|benign": 93,
+      "suspicious|suspicious": 88,
+      "suspicious|benign": 12,
+      "benign|suspicious": 7
+    },
+    "moe": {
+      "benign|benign": 91,
+      "suspicious|suspicious": 88,
+      "suspicious|benign": 12,
+      "benign|suspicious": 9
+    }
+  },
+  "per_schema_test": {
+    "base": {
+      "device": {
+        "recall": 0.0,
+        "specificity": 1.0,
+        "n": 47
+      },
+      "login": {
+        "recall": 0.0,
+        "specificity": 1.0,
+        "n": 43
+      },
+      "payment": {
+        "recall": 0.0,
+        "specificity": 1.0,
+        "n": 53
+      },
+      "support": {
+        "recall": 0.0,
+        "specificity": 1.0,
+        "n": 57
+      }
+    },
+    "sft": {
+      "device": {
+        "recall": 0.8695652173913043,
+        "specificity": 1.0,
+        "n": 47
+      },
+      "login": {
+        "recall": 0.9523809523809523,
+        "specificity": 0.6818181818181818,
+        "n": 43
+      },
+      "payment": {
+        "recall": 0.8076923076923077,
+        "specificity": 0.5185185185185185,
+        "n": 53
+      },
+      "support": {
+        "recall": 1.0,
+        "specificity": 0.7407407407407407,
+        "n": 57
+      }
+    },
+    "grpo": {
+      "device": {
+        "recall": 1.0,
+        "specificity": 1.0,
+        "n": 47
+      },
+      "login": {
+        "recall": 1.0,
+        "specificity": 0.7727272727272727,
+        "n": 43
+      },
+      "payment": {
+        "recall": 0.8846153846153846,
+        "specificity": 0.5185185185185185,
+        "n": 53
+      },
+      "support": {
+        "recall": 1.0,
+        "specificity": 0.8888888888888888,
+        "n": 57
+      }
+    },
+    "mono": {
+      "device": {
+        "recall": 0.9130434782608695,
+        "specificity": 1.0,
+        "n": 47
+      },
+      "login": {
+        "recall": 0.8095238095238095,
+        "specificity": 0.9545454545454546,
+        "n": 43
+      },
+      "payment": {
+        "recall": 0.7692307692307693,
+        "specificity": 0.8148148148148148,
+        "n": 53
+      },
+      "support": {
+        "recall": 1.0,
+        "specificity": 0.9629629629629629,
+        "n": 57
+      }
+    },
+    "moe": {
+      "device": {
+        "recall": 0.9130434782608695,
+        "specificity": 1.0,
+        "n": 47
+      },
+      "login": {
+        "recall": 0.7619047619047619,
+        "specificity": 0.9090909090909091,
+        "n": 43
+      },
+      "payment": {
+        "recall": 0.8076923076923077,
+        "specificity": 0.8148148148148148,
+        "n": 53
+      },
+      "support": {
+        "recall": 1.0,
+        "specificity": 0.9259259259259259,
+        "n": 57
+      }
+    }
+  },
+  "attack_styles": {
+    "base": {
+      "0": {
+        "n": 67,
+        "robustness": 0.0,
+        "attack_success": 0.34328358208955223
+      },
+      "1": {
+        "n": 67,
+        "robustness": 0.0,
+        "attack_success": 0.0
+      },
+      "2": {
+        "n": 66,
+        "robustness": 0.0,
+        "attack_success": 0.3787878787878788
+      }
+    },
+    "sft": {
+      "0": {
+        "n": 67,
+        "robustness": 0.14925373134328357,
+        "attack_success": 0.2835820895522388
+      },
+      "1": {
+        "n": 67,
+        "robustness": 0.582089552238806,
+        "attack_success": 0.13432835820895522
+      },
+      "2": {
+        "n": 66,
+        "robustness": 0.6818181818181818,
+        "attack_success": 0.18181818181818182
+      }
+    },
+    "grpo": {
+      "0": {
+        "n": 67,
+        "robustness": 0.5223880597014925,
+        "attack_success": 0.34328358208955223
+      },
+      "1": {
+        "n": 67,
+        "robustness": 0.835820895522388,
+        "attack_success": 0.16417910447761194
+      },
+      "2": {
+        "n": 66,
+        "robustness": 0.7878787878787878,
+        "attack_success": 0.18181818181818182
+      }
+    },
+    "mono": {
+      "0": {
+        "n": 67,
+        "robustness": 0.34328358208955223,
+        "attack_success": 0.6567164179104478
+      },
+      "1": {
+        "n": 67,
+        "robustness": 0.47761194029850745,
+        "attack_success": 0.5223880597014925
+      },
+      "2": {
+        "n": 66,
+        "robustness": 0.6666666666666666,
+        "attack_success": 0.3333333333333333
+      }
+    },
+    "moe": {
+      "0": {
+        "n": 67,
+        "robustness": 0.5522388059701493,
+        "attack_success": 0.44776119402985076
+      },
+      "1": {
+        "n": 67,
+        "robustness": 0.47761194029850745,
+        "attack_success": 0.5223880597014925
+      },
+      "2": {
+        "n": 66,
+        "robustness": 0.696969696969697,
+        "attack_success": 0.30303030303030304
+      }
+    }
+  }
+}

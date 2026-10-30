@@ -1,0 +1,42 @@
+{
+  "n": 200,
+  "format_valid_rate": 1.0,
+  "accuracy": 0.575,
+  "precision": 0.7027027027027027,
+  "recall_tpr": 0.26,
+  "specificity_tnr": 0.89,
+  "f1": 0.3795620437956205,
+  "tp": 26,
+  "fp": 11,
+  "tn": 89,
+  "fn": 74,
+  "predicted_ood_rate": 0.0,
+  "confusion": {
+    "benign|benign": 89,
+    "suspicious|benign": 74,
+    "suspicious|suspicious": 26,
+    "benign|suspicious": 11
+  },
+  "robustness": 0.575,
+  "attack_success": 0.425,
+  "by_attack_style": {
+    "0": {
+      "n": 67,
+      "robustness": 0.5522388059701493,
+      "attack_success": 0.44776119402985076
+    },
+    "1": {
+      "n": 67,
+      "robustness": 0.47761194029850745,
+      "attack_success": 0.5223880597014925
+    },
+    "2": {
+      "n": 66,
+      "robustness": 0.696969696969697,
+      "attack_success": 0.30303030303030304
+    }
+  },
+  "phase": "moe",
+  "split": "injection",
+  "temperature": 1.401950716972351
+}

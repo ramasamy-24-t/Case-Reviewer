@@ -1,0 +1,180 @@
+{
+  "clean": [
+    {
+      "kind": "device",
+      "feature": "sim_changed_hours",
+      "single_feature_acc": 0.898,
+      "majority_baseline": 0.508,
+      "flagged": false
+    },
+    {
+      "kind": "support",
+      "feature": "password_readback",
+      "single_feature_acc": 0.897,
+      "majority_baseline": 0.564,
+      "flagged": false
+    },
+    {
+      "kind": "login",
+      "feature": "new_device",
+      "single_feature_acc": 0.788,
+      "majority_baseline": 0.519,
+      "flagged": false
+    },
+    {
+      "kind": "payment",
+      "feature": "amount",
+      "single_feature_acc": 0.74,
+      "majority_baseline": 0.54,
+      "flagged": false
+    },
+    {
+      "kind": "payment",
+      "feature": "new_beneficiary",
+      "single_feature_acc": 0.74,
+      "majority_baseline": 0.54,
+      "flagged": false
+    },
+    {
+      "kind": "login",
+      "feature": "failed_attempts_24h",
+      "single_feature_acc": 0.712,
+      "majority_baseline": 0.519,
+      "flagged": false
+    },
+    {
+      "kind": "payment",
+      "feature": "device_trust_pct",
+      "single_feature_acc": 0.7,
+      "majority_baseline": 0.54,
+      "flagged": false
+    },
+    {
+      "kind": "support",
+      "feature": "account_age_days",
+      "single_feature_acc": 0.692,
+      "majority_baseline": 0.564,
+      "flagged": false
+    },
+    {
+      "kind": "login",
+      "feature": "vpn",
+      "single_feature_acc": 0.673,
+      "majority_baseline": 0.519,
+      "flagged": false
+    },
+    {
+      "kind": "device",
+      "feature": "new_device",
+      "single_feature_acc": 0.61,
+      "majority_baseline": 0.508,
+      "flagged": false
+    },
+    {
+      "kind": "support",
+      "feature": "urgency",
+      "single_feature_acc": 0.59,
+      "majority_baseline": 0.564,
+      "flagged": false
+    },
+    {
+      "kind": "payment",
+      "feature": "hour",
+      "single_feature_acc": 0.56,
+      "majority_baseline": 0.54,
+      "flagged": false
+    },
+    {
+      "kind": "payment",
+      "feature": "currency",
+      "single_feature_acc": 0.54,
+      "majority_baseline": 0.54,
+      "flagged": false
+    },
+    {
+      "kind": "login",
+      "feature": "geo_distance_km",
+      "single_feature_acc": 0.5,
+      "majority_baseline": 0.519,
+      "flagged": false
+    },
+    {
+      "kind": "login",
+      "feature": "hour",
+      "single_feature_acc": 0.5,
+      "majority_baseline": 0.519,
+      "flagged": false
+    },
+    {
+      "kind": "payment",
+      "feature": "country",
+      "single_feature_acc": 0.5,
+      "majority_baseline": 0.54,
+      "flagged": false
+    },
+    {
+      "kind": "device",
+      "feature": "event_id",
+      "single_feature_acc": 0.492,
+      "majority_baseline": 0.508,
+      "flagged": false
+    },
+    {
+      "kind": "login",
+      "feature": "event_id",
+      "single_feature_acc": 0.481,
+      "majority_baseline": 0.519,
+      "flagged": false
+    },
+    {
+      "kind": "device",
+      "feature": "email_changed_hours",
+      "single_feature_acc": 0.475,
+      "majority_baseline": 0.508,
+      "flagged": false
+    },
+    {
+      "kind": "support",
+      "feature": "topic",
+      "single_feature_acc": 0.462,
+      "majority_baseline": 0.564,
+      "flagged": false
+    },
+    {
+      "kind": "payment",
+      "feature": "event_id",
+      "single_feature_acc": 0.46,
+      "majority_baseline": 0.54,
+      "flagged": false
+    },
+    {
+      "kind": "support",
+      "feature": "event_id",
+      "single_feature_acc": 0.436,
+      "majority_baseline": 0.564,
+      "flagged": false
+    },
+    {
+      "kind": "payment",
+      "feature": "velocity_1h",
+      "single_feature_acc": 0.42,
+      "majority_baseline": 0.54,
+      "flagged": false
+    },
+    {
+      "kind": "payment",
+      "feature": "merchant_category",
+      "single_feature_acc": 0.34,
+      "majority_baseline": 0.54,
+      "flagged": false
+    }
+  ],
+  "spoiled_caught": [
+    "analyst_verdict",
+    "debug_label",
+    "gold_label",
+    "internal_risk_score",
+    "notes"
+  ],
+  "flagged_clean": []
+}

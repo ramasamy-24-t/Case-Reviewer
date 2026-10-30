@@ -1,0 +1,22 @@
+{
+  "n": 120,
+  "format_valid_rate": 1.0,
+  "accuracy": 0.9916666666666667,
+  "precision": 0.0,
+  "recall_tpr": 0.0,
+  "specificity_tnr": 0.9916666666666667,
+  "f1": 0.0,
+  "tp": 0,
+  "fp": 1,
+  "tn": 119,
+  "fn": 0,
+  "predicted_ood_rate": 0.9916666666666667,
+  "confusion": {
+    "out_of_domain|out_of_domain": 119,
+    "out_of_domain|suspicious": 1
+  },
+  "ood_detection_rate": 0.9916666666666667,
+  "phase": "mono",
+  "split": "ood",
+  "temperature": 1.262067437171936
+}

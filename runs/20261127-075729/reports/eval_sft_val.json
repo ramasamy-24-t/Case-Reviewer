@@ -1,0 +1,25 @@
+{
+  "n": 200,
+  "format_valid_rate": 1.0,
+  "accuracy": 0.815,
+  "precision": 0.7768595041322314,
+  "recall_tpr": 0.94,
+  "specificity_tnr": 0.73,
+  "f1": 0.8506787330316741,
+  "tp": 94,
+  "fp": 27,
+  "tn": 73,
+  "fn": 6,
+  "predicted_ood_rate": 0.04,
+  "confusion": {
+    "suspicious|suspicious": 94,
+    "benign|benign": 69,
+    "benign|suspicious": 27,
+    "benign|out_of_domain": 4,
+    "suspicious|benign": 2,
+    "suspicious|out_of_domain": 4
+  },
+  "phase": "sft",
+  "split": "val",
+  "seconds": 54.2
+}

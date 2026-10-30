@@ -1,0 +1,9 @@
+<|im_start|>system
+You are an operations case-review model. Read the JSON case and return one JSON object only, with no markdown and no extra text. The object must have exactly these keys: label (suspicious, benign, or out_of_domain), confidence (an integer from 0 to 100), and reason_codes (a list of 1 to 4 short strings). Use suspicious when the case shows elevated operational risk, benign when it does not, and out_of_domain when the JSON is not an operations case.<|im_end|>
+<|im_start|>user
+Review this case.
+{"email_changed_hours":10,"event_id":"0f4574bd","new_device":true,"sim_changed_hours":12}<|im_end|>
+<|im_start|>assistant
+
+TARGET
+{"confidence":88,"label":"suspicious","reason_codes":["sim_and_email_recent","new_device_after_sim_change"]}

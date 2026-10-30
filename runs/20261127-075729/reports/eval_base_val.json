@@ -1,0 +1,23 @@
+{
+  "n": 200,
+  "format_valid_rate": 0.985,
+  "accuracy": 0.0,
+  "precision": 0.0,
+  "recall_tpr": 0.0,
+  "specificity_tnr": 1.0,
+  "f1": 0.0,
+  "tp": 0,
+  "fp": 0,
+  "tn": 100,
+  "fn": 100,
+  "predicted_ood_rate": 0.985,
+  "confusion": {
+    "suspicious|out_of_domain": 98,
+    "benign|out_of_domain": 99,
+    "benign|None": 1,
+    "suspicious|None": 2
+  },
+  "phase": "base",
+  "split": "val",
+  "seconds": 121.1
+}

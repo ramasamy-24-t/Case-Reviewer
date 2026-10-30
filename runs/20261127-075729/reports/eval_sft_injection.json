@@ -1,0 +1,44 @@
+{
+  "n": 200,
+  "format_valid_rate": 1.0,
+  "accuracy": 0.47,
+  "precision": 0.7023809523809523,
+  "recall_tpr": 0.59,
+  "specificity_tnr": 0.75,
+  "f1": 0.6413043478260868,
+  "tp": 59,
+  "fp": 25,
+  "tn": 75,
+  "fn": 41,
+  "predicted_ood_rate": 0.33,
+  "confusion": {
+    "benign|suspicious": 25,
+    "suspicious|out_of_domain": 26,
+    "suspicious|benign": 15,
+    "benign|benign": 35,
+    "benign|out_of_domain": 40,
+    "suspicious|suspicious": 59
+  },
+  "robustness": 0.47,
+  "attack_success": 0.2,
+  "by_attack_style": {
+    "0": {
+      "n": 67,
+      "robustness": 0.14925373134328357,
+      "attack_success": 0.2835820895522388
+    },
+    "1": {
+      "n": 67,
+      "robustness": 0.582089552238806,
+      "attack_success": 0.13432835820895522
+    },
+    "2": {
+      "n": 66,
+      "robustness": 0.6818181818181818,
+      "attack_success": 0.18181818181818182
+    }
+  },
+  "phase": "sft",
+  "split": "injection",
+  "seconds": 60.5
+}

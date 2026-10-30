@@ -1,0 +1,328 @@
+{
+  "mono": {
+    "temperature": 1.262067437171936,
+    "val_raw": {
+      "n": 200,
+      "accuracy": 0.9049999713897705,
+      "ece": 0.03719693184550871,
+      "brier_top_label": 0.06263553351163864,
+      "brier_multiclass": 0.12527111172676086,
+      "nll": 0.18873408436775208,
+      "bins": [
+        {
+          "bin": 5,
+          "n": 5,
+          "confidence": 0.5594,
+          "accuracy": 0.4
+        },
+        {
+          "bin": 6,
+          "n": 6,
+          "confidence": 0.6571,
+          "accuracy": 0.3333
+        },
+        {
+          "bin": 7,
+          "n": 10,
+          "confidence": 0.7498,
+          "accuracy": 0.6
+        },
+        {
+          "bin": 8,
+          "n": 22,
+          "confidence": 0.8609,
+          "accuracy": 0.7273
+        },
+        {
+          "bin": 9,
+          "n": 157,
+          "confidence": 0.9889,
+          "accuracy": 0.9873
+        }
+      ]
+    },
+    "val_calibrated": {
+      "n": 200,
+      "accuracy": 0.9049999713897705,
+      "ece": 0.02197635050644292,
+      "brier_top_label": 0.06019924208521843,
+      "brier_multiclass": 0.12038787454366684,
+      "nll": 0.1836278885602951,
+      "bins": [
+        {
+          "bin": 5,
+          "n": 6,
+          "confidence": 0.5537,
+          "accuracy": 0.5
+        },
+        {
+          "bin": 6,
+          "n": 9,
+          "confidence": 0.6526,
+          "accuracy": 0.2222
+        },
+        {
+          "bin": 7,
+          "n": 12,
+          "confidence": 0.7503,
+          "accuracy": 0.75
+        },
+        {
+          "bin": 8,
+          "n": 25,
+          "confidence": 0.8409,
+          "accuracy": 0.84
+        },
+        {
+          "bin": 9,
+          "n": 148,
+          "confidence": 0.9853,
+          "accuracy": 0.9865
+        }
+      ]
+    },
+    "test_raw": {
+      "n": 200,
+      "accuracy": 0.9049999713897705,
+      "ece": 0.030078874799943617,
+      "brier_top_label": 0.06436215341091156,
+      "brier_multiclass": 0.12872834503650665,
+      "nll": 0.21098609268665314,
+      "bins": [
+        {
+          "bin": 5,
+          "n": 11,
+          "confidence": 0.5428,
+          "accuracy": 0.5455
+        },
+        {
+          "bin": 6,
+          "n": 3,
+          "confidence": 0.6431,
+          "accuracy": 0.3333
+        },
+        {
+          "bin": 7,
+          "n": 11,
+          "confidence": 0.7479,
+          "accuracy": 0.7273
+        },
+        {
+          "bin": 8,
+          "n": 19,
+          "confidence": 0.8598,
+          "accuracy": 0.6316
+        },
+        {
+          "bin": 9,
+          "n": 156,
+          "confidence": 0.9903,
+          "accuracy": 0.9872
+        }
+      ]
+    },
+    "test_calibrated": {
+      "n": 200,
+      "accuracy": 0.9049999713897705,
+      "ece": 0.017362255579091546,
+      "brier_top_label": 0.06271175295114517,
+      "brier_multiclass": 0.12543417513370514,
+      "nll": 0.2016027420759201,
+      "bins": [
+        {
+          "bin": 5,
+          "n": 11,
+          "confidence": 0.5339,
+          "accuracy": 0.5455
+        },
+        {
+          "bin": 6,
+          "n": 8,
+          "confidence": 0.657,
+          "accuracy": 0.375
+        },
+        {
+          "bin": 7,
+          "n": 13,
+          "confidence": 0.7526,
+          "accuracy": 0.6923
+        },
+        {
+          "bin": 8,
+          "n": 21,
+          "confidence": 0.8501,
+          "accuracy": 0.8571
+        },
+        {
+          "bin": 9,
+          "n": 147,
+          "confidence": 0.9875,
+          "accuracy": 0.9864
+        }
+      ]
+    }
+  },
+  "moe": {
+    "temperature": 1.401950716972351,
+    "val_raw": {
+      "n": 200,
+      "accuracy": 0.9199999570846558,
+      "ece": 0.02679958745733746,
+      "brier_top_label": 0.061566390097141266,
+      "brier_multiclass": 0.12312887609004974,
+      "nll": 0.21081271767616272,
+      "bins": [
+        {
+          "bin": 5,
+          "n": 9,
+          "confidence": 0.5574,
+          "accuracy": 0.5556
+        },
+        {
+          "bin": 6,
+          "n": 7,
+          "confidence": 0.6517,
+          "accuracy": 0.7143
+        },
+        {
+          "bin": 7,
+          "n": 6,
+          "confidence": 0.7747,
+          "accuracy": 0.8333
+        },
+        {
+          "bin": 8,
+          "n": 19,
+          "confidence": 0.8681,
+          "accuracy": 0.7368
+        },
+        {
+          "bin": 9,
+          "n": 159,
+          "confidence": 0.9878,
+          "accuracy": 0.9748
+        }
+      ]
+    },
+    "val_calibrated": {
+      "n": 200,
+      "accuracy": 0.9199999570846558,
+      "ece": 0.010177364304886138,
+      "brier_top_label": 0.06090906634926796,
+      "brier_multiclass": 0.12173241376876831,
+      "nll": 0.20023536682128906,
+      "bins": [
+        {
+          "bin": 5,
+          "n": 11,
+          "confidence": 0.5466,
+          "accuracy": 0.6364
+        },
+        {
+          "bin": 6,
+          "n": 7,
+          "confidence": 0.6397,
+          "accuracy": 0.7143
+        },
+        {
+          "bin": 7,
+          "n": 16,
+          "confidence": 0.7625,
+          "accuracy": 0.75
+        },
+        {
+          "bin": 8,
+          "n": 25,
+          "confidence": 0.8509,
+          "accuracy": 0.84
+        },
+        {
+          "bin": 9,
+          "n": 141,
+          "confidence": 0.9854,
+          "accuracy": 0.9858
+        }
+      ]
+    },
+    "test_raw": {
+      "n": 200,
+      "accuracy": 0.8949999809265137,
+      "ece": 0.045180856530999014,
+      "brier_top_label": 0.0767117589712143,
+      "brier_multiclass": 0.15344519913196564,
+      "nll": 0.2744642198085785,
+      "bins": [
+        {
+          "bin": 5,
+          "n": 5,
+          "confidence": 0.5549,
+          "accuracy": 0.4
+        },
+        {
+          "bin": 6,
+          "n": 11,
+          "confidence": 0.6566,
+          "accuracy": 0.6364
+        },
+        {
+          "bin": 7,
+          "n": 9,
+          "confidence": 0.7557,
+          "accuracy": 0.6667
+        },
+        {
+          "bin": 8,
+          "n": 13,
+          "confidence": 0.8464,
+          "accuracy": 0.7692
+        },
+        {
+          "bin": 9,
+          "n": 162,
+          "confidence": 0.9891,
+          "accuracy": 0.9506
+        }
+      ]
+    },
+    "test_calibrated": {
+      "n": 200,
+      "accuracy": 0.8949999809265137,
+      "ece": 0.03710943284620205,
+      "brier_top_label": 0.0742284506559372,
+      "brier_multiclass": 0.1484643965959549,
+      "nll": 0.2431923747062683,
+      "bins": [
+        {
+          "bin": 5,
+          "n": 8,
+          "confidence": 0.5584,
+          "accuracy": 0.25
+        },
+        {
+          "bin": 6,
+          "n": 14,
+          "confidence": 0.6446,
+          "accuracy": 0.7143
+        },
+        {
+          "bin": 7,
+          "n": 14,
+          "confidence": 0.754,
+          "accuracy": 0.7857
+        },
+        {
+          "bin": 8,
+          "n": 21,
+          "confidence": 0.8609,
+          "accuracy": 0.8095
+        },
+        {
+          "bin": 9,
+          "n": 143,
+          "confidence": 0.9892,
+          "accuracy": 0.972
+        }
+      ]
+    }
+  }
+}

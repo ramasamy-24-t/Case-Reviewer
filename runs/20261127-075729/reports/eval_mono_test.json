@@ -1,0 +1,23 @@
+{
+  "n": 200,
+  "format_valid_rate": 1.0,
+  "accuracy": 0.905,
+  "precision": 0.9263157894736842,
+  "recall_tpr": 0.88,
+  "specificity_tnr": 0.93,
+  "f1": 0.9025641025641025,
+  "tp": 88,
+  "fp": 7,
+  "tn": 93,
+  "fn": 12,
+  "predicted_ood_rate": 0.0,
+  "confusion": {
+    "benign|benign": 93,
+    "suspicious|suspicious": 88,
+    "suspicious|benign": 12,
+    "benign|suspicious": 7
+  },
+  "phase": "mono",
+  "split": "test",
+  "temperature": 1.262067437171936
+}

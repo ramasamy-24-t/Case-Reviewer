@@ -1,0 +1,23 @@
+{
+  "n": 200,
+  "format_valid_rate": 1.0,
+  "accuracy": 0.76,
+  "precision": 0.703125,
+  "recall_tpr": 0.9,
+  "specificity_tnr": 0.62,
+  "f1": 0.7894736842105263,
+  "tp": 90,
+  "fp": 38,
+  "tn": 62,
+  "fn": 10,
+  "predicted_ood_rate": 0.0,
+  "confusion": {
+    "benign|benign": 62,
+    "benign|suspicious": 38,
+    "suspicious|benign": 10,
+    "suspicious|suspicious": 90
+  },
+  "phase": "sft",
+  "split": "zeroshot",
+  "seconds": 52.2
+}

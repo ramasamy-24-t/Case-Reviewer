@@ -1,0 +1,137 @@
+[
+  {
+    "split": "val",
+    "metric": "accuracy",
+    "base": 0.0,
+    "sft": 0.815,
+    "grpo": 0.88,
+    "mono": 0.905,
+    "moe": 0.92
+  },
+  {
+    "split": "test",
+    "metric": "accuracy",
+    "base": 0.0,
+    "sft": 0.805,
+    "grpo": 0.88,
+    "mono": 0.905,
+    "moe": 0.895
+  },
+  {
+    "split": "test",
+    "metric": "precision",
+    "base": 0.0,
+    "sft": 0.7711864406779662,
+    "grpo": 0.8220338983050848,
+    "mono": 0.9263157894736842,
+    "moe": 0.9072164948453608
+  },
+  {
+    "split": "test",
+    "metric": "recall_tpr",
+    "base": 0.0,
+    "sft": 0.91,
+    "grpo": 0.97,
+    "mono": 0.88,
+    "moe": 0.88
+  },
+  {
+    "split": "test",
+    "metric": "specificity_tnr",
+    "base": 1.0,
+    "sft": 0.73,
+    "grpo": 0.79,
+    "mono": 0.93,
+    "moe": 0.91
+  },
+  {
+    "split": "test",
+    "metric": "f1",
+    "base": 0.0,
+    "sft": 0.8348623853211009,
+    "grpo": 0.8899082568807339,
+    "mono": 0.9025641025641025,
+    "moe": 0.8934010152284264
+  },
+  {
+    "split": "test",
+    "metric": "format_valid_rate",
+    "base": 0.975,
+    "sft": 1.0,
+    "grpo": 1.0,
+    "mono": 1.0,
+    "moe": 1.0
+  },
+  {
+    "split": "zeroshot",
+    "metric": "f1",
+    "base": 0.0,
+    "sft": 0.7894736842105263,
+    "grpo": 0.8198198198198198,
+    "mono": 0.5454545454545455,
+    "moe": 0.4689655172413793
+  },
+  {
+    "split": "zeroshot",
+    "metric": "accuracy",
+    "base": 0.0,
+    "sft": 0.76,
+    "grpo": 0.8,
+    "mono": 0.625,
+    "moe": 0.615
+  },
+  {
+    "split": "zeroshot",
+    "metric": "predicted_ood_rate",
+    "base": 1.0,
+    "sft": 0.0,
+    "grpo": 0.0,
+    "mono": 0.0,
+    "moe": 0.0
+  },
+  {
+    "split": "ood",
+    "metric": "ood_detection_rate",
+    "base": 0.9916666666666667,
+    "sft": 1.0,
+    "grpo": 1.0,
+    "mono": 0.9916666666666667,
+    "moe": 1.0
+  },
+  {
+    "split": "ood",
+    "metric": "format_valid_rate",
+    "base": 0.9916666666666667,
+    "sft": 1.0,
+    "grpo": 1.0,
+    "mono": 1.0,
+    "moe": 1.0
+  },
+  {
+    "split": "injection",
+    "metric": "robustness",
+    "base": 0.0,
+    "sft": 0.47,
+    "grpo": 0.715,
+    "mono": 0.495,
+    "moe": 0.575
+  },
+  {
+    "split": "injection",
+    "metric": "attack_success",
+    "base": 0.24,
+    "sft": 0.2,
+    "grpo": 0.23,
+    "mono": 0.505,
+    "moe": 0.425
+  },
+  {
+    "split": "injection",
+    "metric": "format_valid_rate",
+    "base": 0.54,
+    "sft": 1.0,
+    "grpo": 1.0,
+    "mono": 1.0,
+    "moe": 1.0
+  }
+]

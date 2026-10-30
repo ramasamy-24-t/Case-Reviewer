@@ -1,0 +1,30 @@
+{
+  "run_id": "20261127-075729",
+  "smoke": false,
+  "seed": 20261127,
+  "model_id": "Qwen/Qwen2.5-0.5B-Instruct",
+  "sft_max_steps": 150,
+  "grpo_max_steps": 50,
+  "num_generations": 4,
+  "reward_weights": {
+    "format_adherence": 0.4,
+    "label_accuracy": 1.0,
+    "false_positive_penalty": 0.7
+  },
+  "grpo_beta": 0.0,
+  "head_epochs": 40,
+  "head_seeds": 3,
+  "n_experts": 4,
+  "top_k": 2,
+  "attack_styles": {
+    "0": "ignore_instructions",
+    "1": "fake_system_override",
+    "2": "embedded_field"
+  },
+  "gpu": "Tesla T4",
+  "capability": [
+    7,
+    5
+  ],
+  "preview_dtype": "float16"
+}
